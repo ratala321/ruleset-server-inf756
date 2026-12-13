@@ -7,7 +7,7 @@ app = Flask(__name__)
 def index():
   return jsonify([
     {
-      "id": 21,
+      "id": 101,
       "name": "default ruleset",
       "description": "",
       "servorTick": 1000,
